@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "generated": "2026-12-16T09:37:11Z",
+  "generated": "2026-12-17T01:55:30Z",
   "count": 29,
   "fresh": 29,
   "stale": 0,
@@ -8,258 +8,258 @@
   "source": "Yahoo Finance (query1/query2). Educational use."
  },
  "AARTIPHARM": {
-  "ema200": 833.36,
+  "ema200": 830.26,
   "pe": 32,
   "roe": 12,
   "de": 0.05,
   "salesCagr": 14,
   "promoter": 42.9,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "ASTRAMICRO": {
-  "ema200": 1438.22,
+  "ema200": 1434.95,
   "pe": 83,
   "roe": 14,
   "de": 0.05,
   "salesCagr": 46,
   "promoter": 6.5,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "COFORGE": {
-  "ema200": 1728.14,
+  "ema200": 1722.87,
   "pe": 48,
   "roe": 14,
   "de": 0.11,
   "salesCagr": 24,
   "promoter": 0.0,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "CONCORDBIO": {
-  "ema200": 622.67,
+  "ema200": 623.05,
   "pe": 45,
   "roe": 15,
   "de": 0.0,
   "salesCagr": 11,
   "promoter": 44.1,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "CYIENTDLM": {
-  "ema200": 629.64,
+  "ema200": 627.51,
   "pe": 67,
   "roe": 7,
   "de": 0.3,
   "salesCagr": 34,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "ENTERO": {
-  "ema200": 1448.55,
+  "ema200": 1445.97,
   "pe": 36,
   "roe": 6,
   "de": 0.2,
   "salesCagr": 20,
   "promoter": 52.4,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "GOODLUCK": {
-  "ema200": 467.77,
+  "ema200": 467.33,
   "pe": 28,
   "roe": 14,
   "de": 1.0,
   "salesCagr": 20,
   "promoter": 54.0,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "GRAVITA": {
-  "ema200": 1580.3,
+  "ema200": 1581.87,
   "pe": 33,
   "roe": 18,
   "de": 0.15,
   "salesCagr": 20,
   "promoter": 55.9,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "HBLENGINE": {
-  "ema200": 762.41,
+  "ema200": 762.82,
   "pe": 25,
   "roe": 20,
   "de": 0.0,
   "salesCagr": 25,
   "promoter": 59.1,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "HINDZINC": {
-  "ema200": 568.82,
+  "ema200": 569.16,
   "pe": 18,
   "roe": 40,
   "de": 0.6,
   "salesCagr": 8,
   "promoter": 60.7,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "IDEAFORGE": {
-  "ema200": 687.93,
+  "ema200": 686.31,
   "roe": -10,
   "de": 0.0,
   "salesCagr": -47,
   "promoter": 29.0,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "JSFB": {
-  "ema200": 439.24,
+  "ema200": 439.83,
   "pe": 15,
   "roe": 11,
   "salesCagr": 12,
   "promoter": 22.0,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "KMEW": {
-  "ema200": 520.23,
+  "ema200": 518.51,
   "pe": 76,
   "roe": 22,
   "de": 0.2,
   "salesCagr": 45,
   "promoter": 53.6,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "MOTILALOFS": {
-  "ema200": 968.91,
+  "ema200": 966.0,
   "pe": 26,
   "roe": 24,
   "salesCagr": 17,
   "promoter": 67.2,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "NH": {
-  "ema200": 1868.45,
+  "ema200": 1866.55,
   "pe": 42,
   "roe": 22,
   "de": 0.53,
   "salesCagr": 25,
   "promoter": 63.3,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "PAYTM": {
-  "ema200": 1451.09,
+  "ema200": 1449.12,
   "pe": 145,
   "roe": 5,
   "de": 0.05,
   "salesCagr": 22,
   "promoter": 0.0,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "PRIVISCL": {
-  "ema200": 3346.6,
+  "ema200": 3340.69,
   "pe": 43,
   "roe": 23,
   "de": 0.6,
   "salesCagr": 37,
   "promoter": 60.6,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "RATEGAIN": {
-  "ema200": 722.46,
+  "ema200": 723.41,
   "pe": 37,
   "roe": 13,
   "de": 0.01,
   "salesCagr": 20,
   "promoter": 48.8,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "SAILIFE": {
-  "ema200": 1373.11,
+  "ema200": 1366.12,
   "pe": 74,
   "roe": 15,
   "de": 0.15,
   "salesCagr": 18,
   "promoter": 34.5,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "SANSERA": {
-  "ema200": 3489.96,
+  "ema200": 3472.14,
   "pe": 42.5,
   "roe": 12,
   "de": 0.11,
   "salesCagr": 21,
   "promoter": 30.1,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "SAREGAMA": {
-  "ema200": 477.04,
+  "ema200": 476.36,
   "pe": 40,
   "roe": 13,
   "de": 0.0,
   "salesCagr": 15,
   "promoter": 60.0,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "SBCL": {
-  "ema200": 818.62,
+  "ema200": 815.08,
   "pe": 38,
   "roe": 21,
   "de": 0.08,
   "salesCagr": 18,
   "promoter": 33.4,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "SHILPAMED": {
-  "ema200": 678.05,
+  "ema200": 675.13,
   "pe": 48,
   "roe": 3.4,
   "de": 0.25,
   "salesCagr": 7,
   "promoter": 40.1,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "TDPOWERSYS": {
-  "ema200": 592.02,
+  "ema200": 591.78,
   "pe": 80,
   "roe": 19,
   "de": 0.02,
   "salesCagr": 46,
   "promoter": 26.9,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "TIMETECHNO": {
-  "ema200": 185.21,
+  "ema200": 185.07,
   "pe": 26,
   "roe": 14,
   "de": 0.25,
   "salesCagr": 8,
   "promoter": 48.0,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "UFBL": {
-  "ema200": 496.24,
+  "ema200": 495.96,
   "de": 2.06,
   "salesCagr": -6,
   "promoter": 34.6,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "VENUSPIPES": {
-  "ema200": 1558.44,
+  "ema200": 1557.22,
   "pe": 30,
   "roe": 17,
   "de": 0.37,
   "salesCagr": 25,
   "promoter": 48.4,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "VISHNU": {
-  "ema200": 572.32,
+  "ema200": 572.8,
   "pe": 26,
   "roe": 18,
   "de": 0.37,
   "salesCagr": 15,
   "promoter": 69.2,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  },
  "VIYASH": {
-  "ema200": 231.53,
+  "ema200": 231.55,
   "pe": 66,
   "roe": 9,
   "de": 0.2,
   "salesCagr": 14,
   "promoter": 61.3,
-  "src": "Yahoo NS 2026-12-16"
+  "src": "Yahoo NS 2026-12-17"
  }
 }
